@@ -13,7 +13,7 @@
 
         header {
             background-color: #007BFF;
-            color: pink;
+            color: white;
             padding: 20px;
             text-align: center;
         }
